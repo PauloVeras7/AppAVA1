@@ -1,0 +1,7 @@
+{
+  "name": "AppAVA1",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
