@@ -1,20 +1,26 @@
-<ion-header [translucent]="true">
+<ion-header>
   <ion-toolbar>
-    <ion-title>
-      Blank
-    </ion-title>
+    <ion-title>Cartão de Identificação</ion-title>
   </ion-toolbar>
 </ion-header>
 
-<ion-content [fullscreen]="true">
-  <ion-header collapse="condense">
-    <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
-    </ion-toolbar>
-  </ion-header>
+<ion-content class="ion-padding">
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
-  </div>
+  <ion-card>
+    <img src="assets/foto.jpg" />
+
+    <ion-card-header>
+      <ion-card-title>PAULO HENRIQUE VERAS</ion-card-title>
+      <ion-card-subtitle>ADS0301M - BS</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+      Sou aluno do 3º período de Análise e Desenvolvimento de Sistemas na UNISUAM.
+    </ion-card-content>
+
+    <ion-button expand="block" (click)="irParaSobre()">
+      Sobre
+    </ion-button>
+  </ion-card>
+
 </ion-content>

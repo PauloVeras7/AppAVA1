@@ -1,0 +1,38 @@
+ion-content {
+  --background: linear-gradient(135deg, #020617, #1e1b4b, #db2777);
+  color: #ffffff;
+}
+
+ion-toolbar {
+  --background: rgba(15, 23, 42, 0.8);
+  --color: #ffffff;
+  backdrop-filter: blur(10px);
+}
+
+h2 {
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #ffffff;
+  text-shadow: 0 0 8px rgba(59, 130, 246, 0.6);
+}
+
+p {
+  text-align: justify;
+  line-height: 1.6;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+ion-button {
+  margin-top: 16px;
+  --background: linear-gradient(90deg, #3b82f6, #ec4899);
+  --color: #ffffff;
+  --border-radius: 12px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+ion-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.7);
+}
